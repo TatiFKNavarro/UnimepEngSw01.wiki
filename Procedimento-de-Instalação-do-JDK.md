@@ -6,10 +6,10 @@
 2.	Depois de feito o download e instalação, atualize a variável de ambiente PATH acrescentando o caminho completo do compilador C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
      * Para isso, acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
 
-
 ![PATH_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(1).png)
 
      * Após isso, clique em “Variáveis de Ambiente”.
+
 ![PATH_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(2).PNG)
 
      * Localize a variável “**PATH**” na tabela de “Variáveis do Sistema” e efetue um duplo clique sobre ela.
@@ -17,6 +17,7 @@
 ![PATH_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(3).PNG)
 
      * Na tela que se abrir, clique em “Novo” e informe o caminho de instalação do seu JDK, anteriormente C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
+
 ![PATH_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(4).PNG)
 
 3.	Na tela de Variáveis de Ambiente, mais especificamente na tabela de “Variáveis do Sistema”, clique em “Novo”.
