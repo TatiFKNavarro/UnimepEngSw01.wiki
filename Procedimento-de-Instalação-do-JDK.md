@@ -17,7 +17,7 @@
 
 ![PATH_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(3).PNG)
 
-     * Na tela que se abrir, clique em “Novo” e informe o caminho de instalação do seu JDK, anteriormente C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
+* Na tela que se abrir, clique em “Novo” e informe o caminho de instalação do seu JDK, anteriormente C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
 
 ![PATH_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(4).PNG)
 
