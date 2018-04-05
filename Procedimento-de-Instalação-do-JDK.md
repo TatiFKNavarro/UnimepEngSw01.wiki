@@ -4,7 +4,7 @@
 ![Site JDK](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%201%20-%20Baixar%20JDK/Site_JDK.png)
 
 2.	Depois de feito o download e instalação, atualize a variável de ambiente PATH acrescentando o caminho completo do compilador C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
-     * Para isso, acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
+     Para isso, acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
 
 ![PATH_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(1).png)
 
