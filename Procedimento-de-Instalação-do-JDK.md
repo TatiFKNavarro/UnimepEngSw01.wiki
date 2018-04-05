@@ -1,6 +1,8 @@
 # Guia Passo a Passo
 1.	Primeiramente, verifique se o **JDK** está instalado na máquina (**JVM não é suficiente**). Caso não estiver instalado, acesse a guia de downloads do site da [Oracle](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html) e efetue o download gratuito do JDK 8u161. Escolha a plataforma que desejar.
 
+![Site JDK](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%201%20-%20Baixar%20JDK/Site_JDK.png)
+
 2.	Depois de feito o download e instalação, atualize a variável de ambiente PATH acrescentando o caminho completo do compilador C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
      * Para isso, acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
      * Após isso, clique em “Variáveis de Ambiente”.
