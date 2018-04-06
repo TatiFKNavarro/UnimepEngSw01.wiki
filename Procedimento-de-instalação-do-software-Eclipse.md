@@ -8,11 +8,11 @@
 
 ![SITE_ECLIPSE_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Site%20Eclipse%20(2).PNG)
 
-3. Execute a aplicação.
+3. Execute a **aplicação**.
 
 ![SITE_ECLIPSE_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Site%20Eclipse%20(3).PNG)
 
-4. Aguarde a inicializar a instalação
+4. Aguarde a inicializar a **instalação**.
 
 ![ECLIPSE_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(1).PNG)
 
@@ -24,11 +24,11 @@
 
 ![ECLIPSE_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(3).PNG)
 
-7. Aguarde o início da instalação.
+7. Aguarde o início da **instalação**.
 
 ![ECLIPSE_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(4).PNG)
 
-8. Clique em **“Remember accepted licenses” e depois em “Accept”**.
+8. Clique em **“Remember accepted licenses”** e depois em **“Accept”**.
 
 ![ECLIPSE_5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(5).PNG)
 
@@ -44,15 +44,15 @@
 
 ![ECLIPSE_8](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(8).PNG)
 
-12. Clique em “Launch”
+12. Clique em **“Launch”**.
 
 ![ECLIPSE_9](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(9).PNG)
 
-13. Aguarde a inicialização do Eclipse.
+13. Aguarde a inicialização do **Eclipse**.
 
 ![ECLIPSE_10](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(10).PNG)
 
-14. Aguarde a inicialização do Eclipse.
+14. Aguarde a inicialização do **Eclipse**.
 
 ![ECLIPSE_11](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(11).PNG)
 
