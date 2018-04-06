@@ -26,7 +26,7 @@ Passo 07 – Clique em “Next >”
 
 ![tomcat5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%204%20-%20Instala%C3%A7%C3%A3o%20TomCat/tomcat5.PNG)
 
-Passo 08 – Clique em “Next >”
+Passo 08 – Clique em “Install”
 
 ![tomcat6](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%204%20-%20Instala%C3%A7%C3%A3o%20TomCat/tomcat6.PNG)
 
