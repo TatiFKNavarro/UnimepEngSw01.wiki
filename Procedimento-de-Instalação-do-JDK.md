@@ -1,4 +1,5 @@
 # Guia Passo a Passo
+
 1.	Primeiramente, verifique se o **JDK** está instalado na máquina (**JVM não é suficiente**). Caso não estiver instalado, acesse a guia de downloads do site da [Oracle](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html) e efetue o download gratuito do JDK 8u161. Escolha a plataforma que desejar.
 
 ![Site JDK](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%201%20-%20Baixar%20JDK/Site_JDK.png)
