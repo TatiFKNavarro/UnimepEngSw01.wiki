@@ -1,1 +1,1 @@
-![Passo 1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/01.PNG)
+Todos os Direitos Reservados ao Grupo 1. Engenharia de Software, UNIMEP 2018.
