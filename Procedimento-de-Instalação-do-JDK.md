@@ -46,6 +46,8 @@
 6.	Na mesma tela, na tabela “Variáveis do Sistema”, clique sobre o botão “Novo”.
 * Em seguida, defina o nome da variável como “**CLASSPATH**” e, em seu valor, informe o caminho para o arquivo “servlet”, contido na pasta “lib” no local onde foi instalado a ferramenta **Apache Tomcat**. Exemplo, C:\Arquivos de programas\Apache Software Foundation\Tomcat 8.5\lib\servlet-api.jar. É importante verificar o caminho correto onde se encontra a ferramenta.
 
+![CLASSPATH_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%206%20-%20Variavel%20CLASSPATH/CLASSPATH.PNG)
+
 7.	Após essas configurações, efetue o download e instalação da **IDE Eclipse**, contida em seu site [oficial](http://www.eclipse.org/downloads/).
  
 
