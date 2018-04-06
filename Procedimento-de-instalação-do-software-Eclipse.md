@@ -2,11 +2,11 @@ Procedimento de instalação do software Eclipse
 
 Passo 1 - Vá até a pagina http://www.eclipse.org/downloads/eclipse-packages/ e selecione a arquitetura (64 bit ou 32 bit).
 
-![Site Eclipse (1).PNG](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/Site%20Eclipse%20(1).PNG)
+![ECLIPSE_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(1).PNG)
 
 Passo 2 – Clique em “Download”.
 
-![Site Eclipse (2).PNG](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/Site%20Eclipse%20(2).PNG)
+![ECLIPSE_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(2).PNG)
 
 Passo 3 – Excute o executável.
 
