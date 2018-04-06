@@ -26,18 +26,25 @@
 
 ![HOME_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%203%20-%20Variavel%20JAVA_HOME/JAVA_HOME.PNG)
 
-4.	Após essas configurações, efetue o download e instalação da ferramenta Apache Tomcat, que pode ser baixada através do próprio site [Tomcat](https://tomcat.apache.org/download-80.cgi), seguindo o versionamento mais adequado para seu caso.
+4.	Após essas configurações, efetue o download e instalação da ferramenta Apache Tomcat, que pode ser baixada através do próprio site [Tomcat](https://tomcat.apache.org/download-80.cgi#8.5.29), seguindo o versionamento mais adequado para seu caso.
 
  ![TOMCAT_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%204%20-%20Instala%C3%A7%C3%A3o%20TomCat/Site_Tomcat.png)
 
 5.	Após instalação da ferramenta **Apache Tomcat**, efetue os seguintes passos:
-     * Acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
-     * Após isso, clique em “Variáveis de Ambiente”.
-     * Na tabela de “Variáveis do Sistema”, clique sobre o botão “Novo”.
-     * Na tela que se abrir, defina o nome da variável como “**CATALINA_HOME**” e, em seu valor, informe o caminho de instalação do da ferramenta Apache Tomcat, como por exemplo C:\Arquivos de programas\Apache Software Foundation\Tomcat 8.0. É importante verificar o caminho correto onde se encontra a ferramenta.
+* Acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
+
+![CATALINA_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(1).png)
+
+* Após isso, clique em “Variáveis de Ambiente”.
+
+![CATALINA_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(2).PNG)
+
+* Na tabela de “Variáveis do Sistema”, clique sobre o botão “Novo”. Defina o nome da variável como “**CATALINA_HOME**” e, em seu valor, informe o caminho de instalação do da ferramenta Apache Tomcat, como por exemplo C:\Arquivos de programas\Apache Software Foundation\Tomcat 8.5. É importante verificar o caminho correto onde se encontra a ferramenta.
+
+![CATALINA_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%205%20-%20Variavel%20CATALINA_HOME/CATALINA_HOME.PNG)
 
 6.	Na mesma tela, na tabela “Variáveis do Sistema”, clique sobre o botão “Novo”.
-     * Em seguida, defina o nome da variável como “**CLASSPATH**” e, em seu valor, informe o caminho para o arquivo “servlet”, contido na pasta “lib” no local onde foi instalado a ferramenta **Apache Tomcat**. Exemplo, C:\Arquivos de programas\Apache Software Foundation\Tomcat 8.0\lib\servlet-api.jar. É importante verificar o caminho correto onde se encontra a ferramenta.
+* Em seguida, defina o nome da variável como “**CLASSPATH**” e, em seu valor, informe o caminho para o arquivo “servlet”, contido na pasta “lib” no local onde foi instalado a ferramenta **Apache Tomcat**. Exemplo, C:\Arquivos de programas\Apache Software Foundation\Tomcat 8.5\lib\servlet-api.jar. É importante verificar o caminho correto onde se encontra a ferramenta.
 
 7.	Após essas configurações, efetue o download e instalação da **IDE Eclipse**, contida em seu site [oficial](http://www.eclipse.org/downloads/).
  
