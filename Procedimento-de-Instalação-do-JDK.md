@@ -31,6 +31,8 @@
 
  ![SITE_TOMCAT](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%204%20-%20Instala%C3%A7%C3%A3o%20TomCat/Site_Tomcat.png)
 
+Para conferir o guia completo de instalação da ferramenta **Apache** **Tomcat**, acesse o nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-Tomcat).
+
 5.	Após instalação da ferramenta **Apache Tomcat**, efetue os seguintes passos:
 * Acesse o menu “Iniciar”, digite “Variáveis” e clique em “Editar as Variáveis de Ambiente do Sistema”.
 
@@ -52,5 +54,5 @@
 7.	Após essas configurações, efetue o download e instalação da **IDE Eclipse**, contida em seu site [oficial](http://www.eclipse.org/downloads/).
 
 ![SITE_ECLIPSE](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Site_Eclipse.png)
- 
 
+Para conferir o guia completo de instalação da ferramenta **Eclipse**, acesse o nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-instala%C3%A7%C3%A3o-do-software-Eclipse).
