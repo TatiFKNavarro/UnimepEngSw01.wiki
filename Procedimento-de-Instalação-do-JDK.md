@@ -56,3 +56,5 @@ Para conferir o guia completo de instalação da ferramenta **Apache** **Tomcat*
 ![SITE_ECLIPSE](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Site_Eclipse.png)
 
 Para conferir o guia completo de instalação da ferramenta **Eclipse**, acesse o nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-instala%C3%A7%C3%A3o-do-software-Eclipse).
+
+Após seguidos todos os passos de instalação, o ambiente estará pronto para ser utilizado.
