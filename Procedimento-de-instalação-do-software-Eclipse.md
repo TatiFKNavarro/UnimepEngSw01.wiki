@@ -32,7 +32,7 @@
 
 ![ECLIPSE_5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(5).PNG)
 
-9. Aguarde finalizar a instalação.
+9. Aguarde finalizar a **instalação**.
 
 ![ECLIPSE_6](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(6).PNG)
 
@@ -40,7 +40,7 @@
 
 ![ECLIPSE_7](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(7).PNG)
 
-11. Aguarde a inicialização do Eclipse.
+11. Aguarde a inicialização do **Eclipse**.
 
 ![ECLIPSE_8](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%207%20-%20Instala%C3%A7%C3%A3o%20do%20Eclipse/Instala%C3%A7%C3%A3o%20Eclipse%20(8).PNG)
 
