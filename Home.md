@@ -1,4 +1,4 @@
-# Bem-vindo à pagina principal da nossa Wiki!
+# Bem-vindo à pagina principal da Wiki!
 
 Acesse os tutoriais através dos seguintes caminhos rápidos:
 
