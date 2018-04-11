@@ -1,14 +1,14 @@
 # Guia Passo a Passo
 
-1.  Com o Eclipse já aberto, acesse no icone Open Perspective no canto superior direito da IDE.
+1.  Com o Eclipse já aberto, acesse no ícone Open Perspective no canto superior direito da IDE.
 
 ![CONFIGURACAO_ECLIPSE_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/1%20-%20Eclipse.png)
 
-2. No Open Perspective selecione **"JavaEE"** e Clique em **"Open"**.
+2. No Open **Perspective** selecione **"JavaEE"** e Clique em **"Open"**.
 
 ![CONFIGURACAO_ECLIPSE_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/2%20-%20Eclipse.png)
 
-3. Após clicar em Open o projeto será criado no canto superior esquerdo da tela
+3. Após clicar em **Open** o projeto será criado no canto superior esquerdo da tela
 
 ![CONFIGURACAO_ECLIPSE_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/3%20-%20Eclipse.PNG)
 
