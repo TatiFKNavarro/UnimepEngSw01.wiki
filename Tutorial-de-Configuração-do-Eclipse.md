@@ -1,0 +1,57 @@
+# Guia Passo a Passo
+
+1.  Com o Eclipse já aberto, acesse no icone Open Perspective no canto superior direito da IDE.
+
+![CONFIGURACAO_ECLIPSE_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/1%20-%20Eclipse.png)
+
+2. No Open Perspective selecione **"JavaEE"** e Clique em **"Open"**.
+
+![CONFIGURACAO_ECLIPSE_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/2%20-%20Eclipse.png)
+
+3. Após clicar em Open o projeto será criado no canto superior esquerdo da tela
+
+![CONFIGURACAO_ECLIPSE_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/3%20-%20Eclipse.PNG)
+
+4. Vá até a aba **"Window"** e selecione **"preferences"**.
+
+![CONFIGURACAO_ECLIPSE_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/4%20-%20Eclipse.PNG)
+
+5. Na tela que abrir selecione a aba **"Java-installed JREs-Search"**
+
+![CONFIGURACAO_ECLIPSE_5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/5%20-%20Eclipse.PNG)
+
+6. Selecione a pasta onde está instalado o JDK e clique em **"OK"**
+
+![CONFIGURACAO_ECLIPSE_6](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/6%20-%20Eclipse.PNG)
+
+7. Uma nova tela será aberta indicando a aplicação escolhida, selecione **"Apply"** e **"Applay and Close"**
+
+![CONFIGURACAO_ECLIPSE_7](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/7%20-%20Eclipse.PNG)
+
+8. Na mesma aba **"Window-Preferences"** vá na aba **Serve** e selecione **"Runtime Environments"** - (Caso o TomCat não esteja configurado Clique em Add)
+
+![CONFIGURACAO_ECLIPSE_8](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/8%20-%20Eclipse.PNG)
+
+9. Em Add, selecione a versão do tomCat e pressione **"Finish"**
+
+![CONFIGURACAO_ECLIPSE_9](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/9%20-%20Eclipse.PNG)
+
+10. O Servidor será apontado na tela, clique em **"apply and Close"**
+
+![CONFIGURACAO_ECLIPSE_10](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/10%20-%20Eclipse.PNG)
+
+11. Na tela Home do eclipse vá até a aba **servers** e clique no link no **"servers are..."**
+
+![CONFIGURACAO_ECLIPSE_11](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/11%20-%20Eclipse.PNG)
+
+12. Selecione a versão desejada e clique em **"finish"**
+
+![CONFIGURACAO_ECLIPSE_12](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/12%20-%20Eclipse.PNG)
+
+13. O servidor aparecerá na aba
+
+![CONFIGURACAO_ECLIPSE_13](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/13%20-%20Eclipse.PNG)
+
+14. Start o servidor no ícone mencionado e ele atualizara para **Started** (Caso ocorra algum erro no star, reinicie o computador e tente novamente
+
+![CONFIGURACAO_ECLIPSE_14](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/14%20-%20Eclipse.PNG)
