@@ -16,7 +16,7 @@
 
 ![CONFIGURACAO_ECLIPSE_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/4%20-%20Eclipse.PNG)
 
-5. Na tela que abrir selecione a aba **"Java-installed JREs-Search"**.
+5. Na tela que abrir selecione a aba **"Java"** > **"Installed JREs"** e clique em **"Search"**.
 
 ![CONFIGURACAO_ECLIPSE_5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/5%20-%20Eclipse.PNG)
 
@@ -28,11 +28,11 @@
 
 ![CONFIGURACAO_ECLIPSE_7](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/7%20-%20Eclipse.PNG)
 
-8. Na mesma aba **"Window-Preferences"** vá na aba **Serve** e selecione **"Runtime Environments"** - (Caso o TomCat não esteja configurado Clique em Add).
+8. Na mesma aba **"Window-Preferences"** vá na aba **"Server"** e selecione **"Runtime Environments"**. Caso o TomCat não esteja configurado, clique em **"Add"**.
 
 ![CONFIGURACAO_ECLIPSE_8](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/8%20-%20Eclipse.PNG)
 
-9. Em Add, selecione a versão do Tom Cat e pressione **"Finish"**.
+9. Em **"Add"**, selecione a versão do TomCat e pressione **"Finish"**.
 
 ![CONFIGURACAO_ECLIPSE_9](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/9%20-%20Eclipse.PNG)
 
@@ -40,7 +40,7 @@
 
 ![CONFIGURACAO_ECLIPSE_10](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/10%20-%20Eclipse.PNG)
 
-11. Na tela Home do eclipse vá até a aba **Servers** e clique no link no **"Servers are..."**.
+11. Na tela Home do eclipse vá até a aba **Servers** e clique no link no **"No Servers are..."**.
 
 ![CONFIGURACAO_ECLIPSE_11](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%208%20-%20Configura%C3%A7%C3%A3o%20do%20Eclipse/11%20-%20Eclipse.PNG)
 
