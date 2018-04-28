@@ -8,6 +8,6 @@ Acesse os tutoriais através dos seguintes caminhos rápidos:
 
 * [Tutorial de Instalação da IDE Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-IDE-Eclipse).
 
-* [Tutorial de Configuração da IDE Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Configura%C3%A7%C3%A3o-do-Eclipse).
+* [Tutorial de Configuração da IDE Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Configura%C3%A7%C3%A3o-da-IDE-Eclipse).
 
 * [Tutorial de Criação do Banco de Dados por Linha de Comando](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando)
