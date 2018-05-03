@@ -96,4 +96,22 @@
 
 ![mysql_24](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%209%20-%20Instala%C3%A7%C3%A3o%20do%20MYSQL/mysql_24.png)
 
-Seguindo esses passos, a instalação do **Apache** **Tomcat** será realizada com sucesso.
+25. Clique em **“Execute”**.
+
+![mysql_25](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%209%20-%20Instala%C3%A7%C3%A3o%20do%20MYSQL/mysql_25.png)
+
+26. Clique em **“Finish”**.
+
+![mysql_26](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%209%20-%20Instala%C3%A7%C3%A3o%20do%20MYSQL/mysql_26.png)
+
+
+27. Clique em **“Next >”**.
+
+![mysql_27](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%209%20-%20Instala%C3%A7%C3%A3o%20do%20MYSQL/mysql_27.png)
+
+28. Clique em **“Finish”**.
+
+![mysql_28](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%209%20-%20Instala%C3%A7%C3%A3o%20do%20MYSQL/mysql_28.png)
+
+
+Seguindo esses passos, a instalação do **MYSQL** será realizada com sucesso.
