@@ -1,6 +1,6 @@
 # Guia Passo a Passo
 
-1. Vá até a página https://dev.mysql.com/downloads/mysql/ e clique em **“Download”**.
+1. Vá até a página [MYSQL](https://dev.mysql.com/downloads/mysql/) e clique em **“Download”**.
 
 ![mysql1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%209%20-%20Instala%C3%A7%C3%A3o%20do%20MYSQL/mysql1.png)
 
