@@ -2,7 +2,8 @@
 
 Com o Sistema de Gerenciamento de Banco de Dados devidamente instalado, siga os passos a seguir para realizar a criação do Banco de Dados.
 
-Caso não tenha feito a instalação de seu SGBD, confira nosso tutorial (https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-MYSQL)
+Caso não tenha feito a instalação de seu SGBD, confira nosso [tutorial ](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-MYSQL) 
+
 
 1.  No menu "Iniciar", digite **"CMD"**. Após isso, clique com o botão direito do mouse em **"Prompt de Comando"**, selecione **"Executar como Administrador"** e confirme.
 
