@@ -6,16 +6,16 @@ São elas que fazem o sistema ser interessante e viável para uso, ajudando a fa
 
 Se tratando da aplicação de Carros, em uma visão geral, as funcionalidades são:
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
+1. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
+2. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
+3. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
+4. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
+5. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
+6. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
+7. Descrever funcionalidade, o que ela possibilita que o usuário faça e um print dela no sistema.
 
 Em seu embasamento, existem as seguintes classes que sustentam o funcionamento das funções:
 
-1.
-2.
-3.
+1. Nome da classe, atributos e métodos.
+2. Nome da classe, atributos e métodos.
+3. Nome da classe, atributos e métodos.
