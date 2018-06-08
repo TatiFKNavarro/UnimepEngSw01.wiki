@@ -2,7 +2,7 @@
 
 Os requisitos funcionais de uma aplicação são aqueles relacionados às suas funcionalidades disponíveis. Ou seja, o que o sistema tem a oferecer para o usuário.
 
-Elas são o que fazem o sistema ser interessante para uso, ajudando a facilitar a vida do usuário através das possibilidades oferecidas.
+São elas que fazem o sistema ser interessante e viável para uso, ajudando a facilitar a vida do usuário através das possibilidades oferecidas. Nesse tópico, serão citadas as principais funcionalidades da aplicação.
 
 Se tratando da aplicação de Carros, em uma visão geral, as funcionalidades são:
 
