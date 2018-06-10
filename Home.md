@@ -1,6 +1,8 @@
 # Bem-vindo à pagina principal da Wiki!
 
-Acesse os tutoriais através dos seguintes caminhos rápidos:
+Acesse os tutoriais através dos seguintes caminhos rápidos.
+
+## Configurações e Instalações
 
 * [Tutorial de Instalação do JDK / Ambiente de Desenvolvimento](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento).
 
@@ -13,3 +15,10 @@ Acesse os tutoriais através dos seguintes caminhos rápidos:
 * [Tutorial de Instalação do MYSQL ](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-MYSQL)
 
 * [Tutorial de Criação do Banco de Dados por Linha de Comando](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando)
+
+***
+
+## Especificações da Aplicação
+
+* [Requisitos Funcionais](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-Funcionais-da-Aplica%C3%A7%C3%A3o)
+
