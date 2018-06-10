@@ -9,9 +9,13 @@ São elas que fazem o sistema ser interessante e viável para uso, ajudando a fa
 Se tratando da aplicação de Carros, em uma visão geral, as funcionalidades são:
 
 **1.** Inserção de registros, no caso, de carros. A inserção permite o preenchimento de nomes, modelos, longitude e latitude.
+
 **2.** Alteração de registros. Possibilita a alteração de um carro já cadastrado, em que todos os seus campos são alteráveis.
+
 **3.** Exclusão de registros. Utilizada para remover o cadastro de um carro, através de poucos cliques.
+
 **4.** Listagem de registros. Utilizada para exibir, em forma de lista, todos os carros cadastrados. É possível também escolher o tipo do carro, que fará com que apenas carros daquele tipo sejam exibidos. Também é permitido exibir todos.
+
 **5.** Pesquisa de registros. Permite que um carro seja buscado pelo seu nome.
 
 Além disso, a interface é bastante polida e de fácil uso, permitindo que usuários menos experientes não tenha problemas durante a utilização.
