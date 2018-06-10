@@ -41,6 +41,15 @@ Em seu embasamento, existem as seguintes classes que sustentam o funcionamento d
 13. HelloResource.
 14. MyApplication.
 
+Além dessas, há também classes utilizadas para testes. São elas:
+
+1. CarroTest.
+2. CloundStorageTest.
+3. CloudStorageUploadTest.
+4. RestTest.
+5. SpringUtil.
+6. UploadServiceTest.
+
 A imagem a seguir demonstra com mais detalhes a estrutura da aplicação:
 
 ![Estrutura](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2014%20-%20Requisitos%20Funcionais/estrutura.jpg?raw=true)
