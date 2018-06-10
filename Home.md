@@ -2,6 +2,8 @@
 
 Acesse os tutoriais através dos seguintes caminhos rápidos.
 
+***
+
 ## Configurações e Instalações
 
 * [Tutorial de Instalação do JDK / Ambiente de Desenvolvimento](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento).
