@@ -8,7 +8,7 @@ São elas que fazem o sistema ser interessante e viável para uso, ajudando a fa
 
 Se tratando da aplicação de Carros, em uma visão geral, as funcionalidades são:
 
-1. Inserção de registros, no caso, de carros. A inserção permite o preenchimento de nomes, modelos, longitude e latitude.
+1. **Inserção de registros**, no caso, de carros. A inserção permite o preenchimento de nomes, modelos, longitude e latitude.
 
 2. Alteração de registros. Possibilita a alteração de um carro já cadastrado, em que todos os seus campos são alteráveis.
 
