@@ -10,24 +10,24 @@
 
 * Após isso, clique em “Variáveis de Ambiente”.
 
-![PATH_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(2).PNG)
+![MAVEN_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-2.PNG?raw=true)
 
 * Localize a variável “**PATH**” na tabela de “Variáveis do Sistema” e efetue um duplo clique sobre ela.
 
-![PATH_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(3).PNG)
+![MAVEN_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-3.PNG?raw=true)
 
 * Na tela que se abrir, clique em “Novo” e informe o caminho de instalação do seu JDK, anteriormente C:\Arquivos de programas\Java\jdk8.0.0_161\bin.
 
-![PATH_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%202%20-%20Atualiza%C3%A7%C3%A3o%20da%20variavel%20PATH/Atualiza%C3%A7%C3%A3o%20de%20variavel%20PATH%20(4).PNG)
+![MAVEN_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-4.PNG?raw=true)
 
 3.	Na tela de Variáveis de Ambiente, mais especificamente na tabela de “Variáveis do Sistema”, clique em “Novo”.
 * Depois, defina o nome da variável como “**JAVA_HOME**” e, em seu valor, cole o caminho C:\Arquivos de programas\Java\jdk8.0.0_161.
 
-![HOME_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%203%20-%20Variavel%20JAVA_HOME/JAVA_HOME.PNG)
+![MAVEN_5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-5.PNG?raw=true)
 
 4.	Após essas configurações, efetue o download e instalação da ferramenta Apache Tomcat, que pode ser baixada através do próprio site [Tomcat](https://tomcat.apache.org/download-80.cgi#8.5.29), seguindo o versionamento mais adequado para seu caso.
 
- ![SITE_TOMCAT](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%204%20-%20Instala%C3%A7%C3%A3o%20TomCat/Site_Tomcat.png)
+ ![MAVEN_6](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%204%20-%20Instala%C3%A7%C3%A3o%20TomCat/Site_Tomcat.png)
 
 Para conferir o guia completo de instalação da ferramenta **Apache** **Tomcat**, acesse o nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-Ferramenta-Apache-Tomcat).
 
