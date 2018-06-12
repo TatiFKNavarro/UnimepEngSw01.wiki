@@ -6,19 +6,15 @@ Requisito não funcional. Em engenharia de sistemas de software, um requisito n�
 
 Tratando-se da aplicação Carros, temos os seguintes requisitos não funcionais. Logo abaixo uma definição de cada um deles. Para cada um temos um link com todos os passos para a instalação e configuração dos mesmos:
 
-1. **JDK - Java Development Kit (JDK)**. Kit de Desenvolvimento Java, e é um conjunto de utilitários que permitem criar sistemas de software para a plataforma Java. É composto por compilador e bibliotecas.
-* [JDK](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento)
+1. **[JDK](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento) - Java Development Kit (JDK)**. Kit de Desenvolvimento Java, e é um conjunto de utilitários que permitem criar sistemas de software para a plataforma Java. É composto por compilador e bibliotecas.
 
-2. **Apache Tomcat**. Trata-se de um servidor web Java, multiplataforma, que pode ser chamado também de um container de servlets. ... Ele pode se comportar como um servidor web (HTTP) ou funcionar integrado a um servidor web dedicado, como o Apache ou o IIS.
-* [Apache Tomcat](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-Ferramenta-Apache-Tomcat)
+2. **[Apache Tomcat](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-Ferramenta-Apache-Tomcat)**. Trata-se de um servidor web Java, multiplataforma, que pode ser chamado também de um container de servlets. ... Ele pode se comportar como um servidor web (HTTP) ou funcionar integrado a um servidor web dedicado, como o Apache ou o IIS.
 
-3. **Eclipse**. Eclipse é um IDE para desenvolvimento Java, porém suporta várias outras linguagens a partir de plugins como C/C++,PHP,ColdFusion, Python, Scala e plataforma Android. Ele foi feito em Java e segue o modelo open source de desenvolvimento de software. Atualmente faz parte do kit de desenvolvimento de software recomendado para desenvolvedores Android.
-* [Instalação do Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-IDE-Eclipse)
-* [Configuração do Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Configura%C3%A7%C3%A3o-da-IDE-Eclipse)
+3. **Eclipse**. Eclipse é um IDE para desenvolvimento Java, porém suporta várias outras linguagens a partir de plugins como C/C++,PHP,ColdFusion, Python, Scala e plataforma Android. Ele foi feito em Java e segue o modelo open source de desenvolvimento de software. Atualmente faz parte do kit de desenvolvimento de software recomendado para desenvolvedores Android. Para o desenvolvimento do projeto Carros, foi feita a [Instalação do Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-IDE-Eclipse)
+e também a [Configuração](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Configura%C3%A7%C3%A3o-da-IDE-Eclipse) para que a aplicação funcionasse corretamente.
 
-4. **MySql**. O MySQL é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada, do inglês Structured Query Language) como interface. É atualmente um dos sistemas de gerenciamento de bancos de dados mais populares, com mais de 10 milhões de instalações pelo mundo.
-* [Instalação e configuração do MySql](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-MYSQL)
-* [Criação do Banco de Dados](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando)
+4. **MySql**. O MySQL é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada, do inglês Structured Query Language) como interface. É atualmente um dos sistemas de gerenciamento de bancos de dados mais populares, com mais de 10 milhões de instalações pelo mundo. Após a [Instalação e configuração do MySql](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-MYSQL)
+foi criado um [Banco de Dados](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando) para armazenar os dados contidos na aplicação.
 
 5. **Angular**. É um framework JavaScript código aberto, mantido pelo Google, lançado originalmente em Outubro de 2010, que auxilia na execução de single-page applications. Seu objetivo é aumentar aplicativos que podem ser acessados por um navegador web, foi construído sob o padrão model-view-view-model (MVVM), em um esforço para facilitar tanto o desenvolvimento quanto o teste dos aplicativos.
 
