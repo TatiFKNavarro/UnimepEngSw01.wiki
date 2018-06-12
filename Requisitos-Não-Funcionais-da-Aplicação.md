@@ -18,7 +18,9 @@ foi criado um [Banco de Dados](https://github.com/TatiTheFreaK/UnimepEngSw01/wik
 
 5. **Angular**. É um framework JavaScript código aberto, mantido pelo Google, lançado originalmente em Outubro de 2010, que auxilia na execução de single-page applications. Seu objetivo é aumentar aplicativos que podem ser acessados por um navegador web, foi construído sob o padrão model-view-view-model (MVVM), em um esforço para facilitar tanto o desenvolvimento quanto o teste dos aplicativos.
 
-6. **Maven**. Apache Maven, ou Maven, é uma ferramenta de automação de compilação utilizada primariamente em projetos Java. Ela é similar à ferramenta Ant, mas é baseada em conceitos e trabalhos diferentes em um modo diferente.
+6. **Maven**. Apache Maven, ou Maven, é uma ferramenta de automação de compilação utilizada primariamente em projetos Java. Ela é similar à ferramenta Ant, mas é baseada em conceitos e trabalhos diferentes em um modo diferente. Fizemos a
+ [instalação e configuração do Maven](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-Maven) na IDE do Eclise para a aplicação compilar corretamente.
+
 
 7. **Variáveis de Ambiente**. As variáveis de sistema estão armazenadas em uma área pequena de memória disponível para todos os programas que rodem dentro do sistema ou sobre o ambiente DOS (incluindo Windows). Fizemos algumas [configurações de variáveis de ambiente](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento) como: _PATH_, _JAVA_HOME_, _CATALINA_HOME_, _CLASSPATH_
 
