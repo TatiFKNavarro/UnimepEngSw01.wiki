@@ -23,4 +23,5 @@ Acesse os tutoriais através dos seguintes caminhos rápidos.
 ## Especificações da Aplicação
 
 * [Requisitos Funcionais](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-Funcionais-da-Aplica%C3%A7%C3%A3o)
+* [Requisitos Não Funcionais](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-N%C3%A3o-Funcionais-da-Aplica%C3%A7%C3%A3o)
 
