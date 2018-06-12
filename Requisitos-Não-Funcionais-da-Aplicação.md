@@ -20,10 +20,6 @@ foi criado um [Banco de Dados](https://github.com/TatiTheFreaK/UnimepEngSw01/wik
 
 6. **Maven**. Apache Maven, ou Maven, é uma ferramenta de automação de compilação utilizada primariamente em projetos Java. Ela é similar à ferramenta Ant, mas é baseada em conceitos e trabalhos diferentes em um modo diferente.
 
-7. **Variáveis de Ambiente**. As variáveis de sistema estão armazenadas em uma área pequena de memória disponível para todos os programas que rodem dentro do sistema ou sobre o ambiente DOS (incluindo Windows). Fizemos algumas [configurações de variáveis de ambiente](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento) como:
-* PATH
-* JAVA_HOME
-* CATALINA_HOME
-* CLASSPATH
+7. **Variáveis de Ambiente**. As variáveis de sistema estão armazenadas em uma área pequena de memória disponível para todos os programas que rodem dentro do sistema ou sobre o ambiente DOS (incluindo Windows). Fizemos algumas [configurações de variáveis de ambiente](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-JDK-e-Ambiente-de-Desenvolvimento) como: _PATH_, _JAVA_HOME_, _CATALINA_HOME_, _CLASSPATH_
 
 8. **Web Services RESTful (JAX-RS)**. A api JAX-RS nos permite trabalhar com o que foi denominado Restful WebServices.
