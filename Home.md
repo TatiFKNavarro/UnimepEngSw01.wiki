@@ -14,18 +14,18 @@ Acesse os tutoriais através dos seguintes caminhos rápidos.
 
 * [Procedimento de Configuração da IDE Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Configura%C3%A7%C3%A3o-da-IDE-Eclipse).
 
-* [Procedimento de Instalação do MYSQL ](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-MYSQL)
+* [Procedimento de Instalação do MYSQL.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-do-MYSQL)
 
-* [Procedimento de Criação do Banco de Dados por Linha de Comando](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando)
+* [Procedimento de Criação do Banco de Dados por Linha de Comando.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando)
 
 
-* [Instalação e configuração do Plugin do Maven no Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Maven)
+* [Instalação e configuração do Plugin do Maven no Eclipse.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Maven)
 
 
 ***
 
 ## Especificações da Aplicação
 
-* [Requisitos Funcionais](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-Funcionais-da-Aplica%C3%A7%C3%A3o)
-* [Requisitos Não Funcionais](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-N%C3%A3o-Funcionais-da-Aplica%C3%A7%C3%A3o)
+* [Requisitos Funcionais.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-Funcionais-da-Aplica%C3%A7%C3%A3o)
+* [Requisitos Não Funcionais.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Requisitos-N%C3%A3o-Funcionais-da-Aplica%C3%A7%C3%A3o)
 
