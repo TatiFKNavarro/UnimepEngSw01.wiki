@@ -2,28 +2,29 @@
 
 1. Abra a IDE do Eclipse
 
-2.	TEXTO.
-
-* MAVEN_1.
+2. Clique em Ajuda -> Instalar Novo Software ...
 
 ![MAVEN_1](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-1.PNG?raw=true)
 
-* MAVEN_2.
+3. Clique no botão Adicionar no canto superior direito.
 
 ![MAVEN_2](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-2.PNG?raw=true)
 
-* MAVEN_3.
+* No pop-up: preencha Name como "M2Eclipse" e Location como "http://download.eclipse.org/technology/m2e/releases" ou http://download.eclipse.org/technology/m2e/milestones/1.0 
+* Agora clique em OK
+
+4. A instalação começará.
 
 ![MAVEN_3](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-3.PNG?raw=true)
 
-* MAVEN_4.
+5. Certifique-se que "Maven Integration for Eclipse" e click em "Next".
 
 ![MAVEN_4](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-4.PNG?raw=true)
 
-* MAVEN_5
+6. Clique em "Next"
 
 ![MAVEN_5](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-5.PNG?raw=true)
 
-* MAVEN_06.
+7. Aceite os termos e "Click" em "Finish".
 
  ![MAVEN_6](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Maven/MAVEN-6.PNG?raw=true)
