@@ -1,4 +1,4 @@
-# Guia Passo a Passo Texto em construção
+# Guia Passo a Passo
 
 1. Abra a IDE do Eclipse
 
