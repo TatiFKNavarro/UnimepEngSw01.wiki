@@ -19,7 +19,7 @@ Acesse os tutoriais através dos seguintes caminhos rápidos.
 * [Procedimento de Criação do Banco de Dados por Linha de Comando](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Cria%C3%A7%C3%A3o-do-Banco-de-Dados-por-Linha-de-Comando)
 
 
-* [Instalação e configuração do Plugin do Maven no Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-Maven)
+* [Instalação e configuração do Plugin do Maven no Eclipse](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Maven)
 
 
 ***
