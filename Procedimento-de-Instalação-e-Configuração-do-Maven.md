@@ -12,7 +12,7 @@
 
 * No pop-up: preencha Name como "M2Eclipse" e Location como "http://download.eclipse.org/technology/m2e/releases" ou http://download.eclipse.org/technology/m2e/milestones/1.0 
 
-* Agora clique em OK
+* Agora clique em OK.
 
 4. A instalação começará.
 
