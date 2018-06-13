@@ -1,6 +1,6 @@
 # Guia Passo a Passo
 
-1. Abra a IDE do Eclipse.
+1. Abra o **IDE** do **Eclipse**.
 
 2. Clique em "**Ajuda**" > "**Instalar Novo Software**".
 
