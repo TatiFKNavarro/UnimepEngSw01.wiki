@@ -57,6 +57,6 @@ Para conferir o guia completo de instalação da ferramenta **Apache** **Tomcat*
 
 Para conferir o guia completo de instalação da ferramenta **Eclipse**, acesse o nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-da-IDE-Eclipse).
 
-Após a instalação, a IDE necessita ser configurada corretamente. Para isso, acesse nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Tutorial-de-Configura%C3%A7%C3%A3o-da-IDE-Eclipse) completo.
+Após a instalação, a IDE necessita ser configurada corretamente. Para isso, acesse nosso [tutorial](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Configura%C3%A7%C3%A3o-da-IDE-Eclipse) completo.
 
 Após seguidos todos os passos de instalação, o ambiente estará pronto para ser utilizado.
