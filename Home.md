@@ -21,7 +21,7 @@ Acesse os tutoriais através dos seguintes caminhos rápidos.
 
 * [Instalação e configuração do Plugin do Maven no Eclipse.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Procedimento-de-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Maven)
 
-* [Importação do projeto.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Importando-projeto-e-utilizando-Maven)
+* [Importação do projeto no IDE Eclipse.](https://github.com/TatiTheFreaK/UnimepEngSw01/wiki/Importando-projeto-e-utilizando-Maven)
 
 
 
