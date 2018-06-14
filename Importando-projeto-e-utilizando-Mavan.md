@@ -10,7 +10,7 @@
 
 ![passo12_02](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Utilizando%20Maven/passo12_02.png?raw=true)
 
-4. Selecione "**Select root directory**" e insira o diretório dos arquivos do projeto.
+4. Selecione "**Select root directory**" e insira o diretório dos arquivos do projeto e clique em "**Finish**"
 
 ![passo12_03](https://github.com/TatiTheFreaK/UnimepEngSw01/blob/master/img/Passo%2013%20-%20Utilizando%20Maven/passo12_03.png?raw=true)
 
